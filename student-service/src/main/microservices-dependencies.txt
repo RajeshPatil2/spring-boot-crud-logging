@@ -1,0 +1,31 @@
+EUREKA SERVER
+- spring-boot-starter-web
+- spring-cloud-starter-netflix-eureka-server
+___________________________________________________________
+API GATEWAY
+- spring-cloud-starter-gateway
+- spring-cloud-starter-netflix-eureka-client
+___________________________________________________________
+STUDENT SERVICE
+- spring-boot-starter-web
+- spring-boot-starter-data-jpa
+- mysql-connector-j
+- spring-cloud-starter-netflix-eureka-client
+___________________________________________________________
+EMPLOYEE SERVICE
+- spring-boot-starter-web
+- spring-boot-starter-data-jpa
+- mysql-connector-j
+- spring-cloud-starter-netflix-eureka-client
+___________________________________________________________
+
+Eureka Server only registers services,
+API Gateway only routes requests,
+Business services handle database and logic.
+___________________________________________________________
+
+I have developed a Spring Boot based microservices 
+application using Eureka Server for service discovery, 
+Spring Cloud Gateway for routing, and 
+independent Student and Employee services 
+with MySQL and JPA, ensuring scalability and loose coupling.
